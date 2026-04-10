@@ -1,0 +1,4 @@
+interface:
+  display_name: "AKShare"
+  short_description: "先执行 AKShare 脚本，再根据结果回答。"
+  default_prompt: "Use $akshare 先检查 akshare 是否可用，再写脚本执行接口，读取真实结果后回答这个金融数据问题。"
